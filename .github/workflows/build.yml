@@ -1,6 +1,10 @@
 name: Build RSDKv4
 
 on:
+
+workflow_dispatch:
+  push:
+    branches: [ main ]
   push:
     paths:
       - android/**
